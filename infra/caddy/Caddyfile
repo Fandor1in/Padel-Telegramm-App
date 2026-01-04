@@ -1,0 +1,8 @@
+# Replace `your-domain.example` with your actual domain name.  Caddy will
+# automatically obtain TLS certificates via Let’s Encrypt.
+
+your-domain.example {
+  reverse_proxy /api/* backend:8080
+  reverse_proxy /bot/* backend:8080
+  reverse_proxy frontend:80
+}
